@@ -5,6 +5,8 @@ Affiliated hardware stores browse the catalog, place orders and confirm them wit
 
 This is a portfolio and learning project. Companies, brands, products and accounts are fictitious.
 
+**Live demo:** [colima.vizook.com](https://colima.vizook.com)
+
 ## What you can do
 
 - Sign in and pick one of your hardware stores.
@@ -73,4 +75,5 @@ in `.env`.
 
 ## Status
 
-The whole flow works locally with Docker. It is not deployed to a server yet.
+Deployed: the web app runs on Vercel, and the services run with Docker Compose on a single server, released with
+a manual GitHub Actions workflow in `b2b-infra`.
