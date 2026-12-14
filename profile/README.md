@@ -42,7 +42,13 @@ flowchart LR
 | [b2b-pim](https://github.com/xcolima/b2b-pim) | Brands, products, warehouses, stock and reservations | Java 21, Spring Boot |
 | [b2b-oms](https://github.com/xcolima/b2b-oms) | Orders, simulated payment and expiration | Java 21, Spring Boot |
 | [b2b-cct](https://github.com/xcolima/b2b-cct) | Notifications built from order events | Java 21, Spring Boot |
-| [b2b-infra](https://github.com/xcolima/b2b-infra) | Docker Compose, PostgreSQL, Kafka and SeaweedFS | Docker |
+| [b2b-infra](https://github.com/xcolima/b2b-infra) | Docker Compose, PostgreSQL, Kafka, SeaweedFS and the deployment | Docker, GitHub Actions |
+| b2b-configs (private) | Configuration and encrypted secrets of each service and environment | YAML, SOPS, age |
+
+## Configuration
+
+All services are configured from one private repository, `b2b-configs`: a file per service and environment,
+secrets encrypted with SOPS and age, and the released version set by `image.tag`.
 
 ## How we work
 
